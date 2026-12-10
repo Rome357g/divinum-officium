@@ -23,7 +23,7 @@ Nosso Deus está no céu: * tudo quanto quis, Ele o fez.;;113
 Batei palmas todas as gentes: * aclamai a Deus com vozes de alegria.;;46
 Atendei à voz da minha súplica, * meu Rei e meu Deus.;;5
 Rendei ao Senhor glória e honra, * rendei ao Senhor glória ao seu nome.;;28
-Louvammos, Deus nosso, * vosso glorioso nome.;;211
+Louvamos, Deus nosso, * vosso glorioso nome.;;211
 Ó gentes, * louvai todas o Senhor.;;116
 
 [Day1 Laudes2]
@@ -364,7 +364,7 @@ Em Israel * grande é o seu nome.;;75
 Senhor, * ouvi a vossa mensagem e temi.;;225
 Com tímpano e côro, * com instrumentos de cordas e flautas, louvai a Deus.;;148;149;150
 
-[Monastic Laudes] (feria 7)
+[Monastic Laudes 7]
 Sê benigno, * Senhor, conforme a tua bondade.;;50
 Por tua fidelidade, * atende a meus rogos, Senhor.;;142
 Dai glória * ao nosso Deus.;;226(1-32)

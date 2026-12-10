@@ -647,7 +647,7 @@ sub setcell {
           $text =~ s/gabc:$temp/@gregScore/s;
         }
       } else {
-        $text =~ s/\{gabc:(.+?)\}/'GABC score $gregFile not found'/;
+        $text =~ s/\{gabc:(.+?)\}/'GABC score $gregFile not found'/s;
       }
     }
 
