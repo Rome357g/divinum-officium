@@ -207,7 +207,7 @@ sub martyrologium {
 
     $output = "v. $a[0]\n";
     $output .= "r. $mobile" if $mobile =~ /\S/;
-    $output .= join("\n", map { length($_) > 4 && !/^\/:/ ? "r. $_" : $_ } @a[1..$#a]) . "\n";
+    $output .= join("\n", map { length($_) > 4 && !/^\/:/ ? "r. $_" : $_ } @a[1 .. $#a]) . "\n";
     $output =~ s/\_\n//g;
 
     $output = join("\n", @a) . "\n" if $lang eq 'Latin-gabc';
@@ -803,12 +803,16 @@ sub _luna {
   $day += 0;
   my %comment = %{setupstring($lang, 'Psalterium/Comment.txt')};
   my @ordinals = split("\n", $comment{'Numeri ordinales'});
-  my $month_name = (split("\n", $comment{Menses}))[$month - 1];
+  my @months = split("\n", $comment{Menses});
+
+  # Lists that do not start with January are for officestring: use English.
+  @months = split("\n", setupstring('English', 'Psalterium/Comment.txt')->{Menses}) if @months != 12;
+  my $month_name = $months[$month - 1];
 
   if ($lang =~ /Latin/i) {
     "Luna $ordinals[$lday-1]. Anno Dómini $year\n";
   } elsif ($lang =~ /Portugues/) {
-     "Lua $ordinals[$lday-1]. Ano do Senhor de $year";
+    "Lua $ordinals[$lday-1]. Ano do Senhor de $year";
   } elsif ($lang =~ /Polski/) {
     "Roku Pańskiego $year, dnia $ordinals[$day-1] $month_name, $ordinals[$lday-1] dnia księżyca.";
   } elsif ($lang =~ /Francais/) {
@@ -820,8 +824,7 @@ sub _luna {
   } elsif ($lang =~ /Bohemice/) {
     "Léta Páně $year, $day. $month_name, $lday. dne věku měsíce.";
   } else {
-    sprintf("$month_name $day%s $year, the $lday%s day of the Moon,",
-      _number_suffix($day), _number_suffix($lday),);
+    sprintf("$month_name $day%s $year, the $lday%s day of the Moon,", _number_suffix($day), _number_suffix($lday));
   }
 }
 

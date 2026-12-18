@@ -1,5 +1,5 @@
 [Officium]
-Sacratissimi Cordis Domini Nostri Jesu Christi
+Le Très Sacré-Cœur de Notre Seigneur Jésus-Christ
 
 [Ant 3]
 Étant ensuite venus à Jésus * et Le voyant déjà mort, ils ne Lui rompirent pas les jambes, mais un des soldats Lui ouvrit le côté avec une lance, et aussitôt il en sortit du sang et de l’eau.
@@ -38,3 +38,6 @@ $Per Dominum
 [Oratio 2]
 Accordez-nous cette grâce, ô Dieu tout-puissant, que, nous glorifiant dans le très saint Cœur de votre Fils bien-aimé, et célébrant les principaux bienfaits de son amour, nous nous réjouissions de l’accomplissement de ces mystères et de leurs fruits.
 $Per eumdem
+
+[Invit]
+Le Christ qui a souffert pour nous, * Venez, adorons-Le.

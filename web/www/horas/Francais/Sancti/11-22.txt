@@ -9,7 +9,7 @@ Je vous bénis, * Père de mon Seigneur Jésus-Christ, car, par votre Fils, le f
 J’ai demandé * au Seigneur un délai de trois jours, afin de pouvoir consacrer ma demeure en église.;;147
 
 [Ant 1]
-II est un secret, Valérien, que je veux vous confier : j’ai un Ange de Dieu qui m’aime, et garde mon corps avec grande jalousie.
+Il est un secret, Valérien, que je veux vous confier : j’ai un Ange de Dieu qui m’aime, et garde mon corps avec grande jalousie.
 
 [Oratio]
 Ô Dieu qui, chaque année, nous réjouissez par la fête de la bienheureuse Cécile, votre Vierge et Martyre, donnez-nous de suivre par l’imitation de sa pieuse vie, celle que nous honorons en cet office.
@@ -80,7 +80,7 @@ Cécile, vierge Romaine, issue de famille noble, voua, dès le premier âge, sa 
 &teDeum
 
 [Lectio7]
-Lecture du saint Évangile de saint Matthieu
+Lecture du saint Évangile selon saint Matthieu
 !Mt 25:1-13
 En ce temps-là : Jésus dit à ses disciples la parabole suivante : Le royaume des cieux est semblable à dix vierges qui prirent leurs lampes et sortirent au-devant de l’époux et de l’épouse. Et le reste.
 _

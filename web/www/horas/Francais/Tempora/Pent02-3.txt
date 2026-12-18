@@ -1,8 +1,8 @@
 [Officium]
-Feria Quarta infra Octavam Corporis Christi
+Mercredi dans l’octave de la Fête du Corps du Christ
 
 [Officium] (rubrica 196 aut rubrica 1955)
-Feria IV infra Hebdomadam II post Octavam Pentecostes
+Mercredi de la 2e semaine après l’Octave de la Pentecôte
 
 [Lectio1]
 Du premier Livre de Samuel
@@ -38,7 +38,7 @@ Revenez maintenant à ma proposition. Ce fut un grand et vénérable miracle que
 
 [Lectio7]
 Lecture du saint Évangile selon saint Jean
-!Jn 6:55-59
+!Jn 6:56-59
 En ce temps-là : Jésus, dit aux Juifs : Ma chair est vraiment une nourriture, et mon sang est vraiment un breuvage. Et le reste.
 _
 Homélie de saint Hilaire, Évêque

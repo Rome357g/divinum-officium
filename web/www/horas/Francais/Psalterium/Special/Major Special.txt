@@ -587,7 +587,7 @@ V. Voix de celui qui crie dans le désert : Préparez la voie du Seigneur.
 R. Rendez droits ses sentiers.
 
 [Adv Vespera_]
-!Ge 49:10
+!Gn 49:10
 v. Le sceptre ne sera point ôté de Juda ni le prince de sa postérité, jusqu’à ce que soit venu Celui qui doit être envoyé ; et c’est Lui qui sera l’attente des nations.
 $Deo gratias
 
@@ -1029,6 +1029,10 @@ _
 $Oremus
 v. Ô Dieu, qui avez voulu que Votre Fils subisse, pour nous, le tourment de la Croix afin de nous soustraire au pouvoir de l’ennemi : accordez à Vos serviteurs que nous sommes, d’obtenir la grâce de la résurrection.
 $Per eumdem
+
+[Suffragium PaschaleV]
+Ant. Il a souffert la sainte Croix, lui qui a brisé les enfers ; ceint de puissance, il est ressuscité le troisième jour, alléluia.
+@:Suffragium Paschale:2-9
 
 [Suffragium BMV Ant]
 !Commémoraison de la Sainte Vierge
